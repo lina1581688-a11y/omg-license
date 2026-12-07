@@ -129,21 +129,5 @@
         "create_date": 1794749232,
         "activate_date": 1794749243,
         "expire_date": 1797341243
-    },
-    "OMG-JYBKFYSW-XRU": {
-        "status": "active",
-        "duration": 30,
-        "note": "小帅虚1",
-        "hwid": null,
-        "last_session": null,
-        "create_date": 1796635590
-    },
-    "OMG-2TWSY4DY-C82": {
-        "status": "active",
-        "duration": 30,
-        "note": "小帅虚2",
-        "hwid": null,
-        "last_session": null,
-        "create_date": 1796635602
     }
 }
