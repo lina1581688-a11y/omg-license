@@ -124,8 +124,10 @@
         "status": "active",
         "duration": 30,
         "note": "小帅直播",
-        "hwid": null,
-        "last_session": null,
-        "create_date": 1797385950
+        "hwid": "20CFA29550AABC56892870B6AA3CEA67",
+        "last_session": "b1f1f666-9dc9-4f21-aa56-e5b7538b96ff",
+        "create_date": 1797385950,
+        "activate_date": 1797385998,
+        "expire_date": 1799977998
     }
 }
