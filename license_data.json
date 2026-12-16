@@ -119,5 +119,13 @@
         "expire_date": 1823155147,
         "last_session": "e3e16065-9a5c-4fc9-8b3b-6d077be85a85",
         "last_heartbeat": null
+    },
+    "OMG-CND7JRGA-5LH": {
+        "status": "active",
+        "duration": 30,
+        "note": "小帅直播",
+        "hwid": null,
+        "last_session": null,
+        "create_date": 1797385950
     }
 }
