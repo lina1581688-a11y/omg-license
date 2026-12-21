@@ -76,17 +76,6 @@
         "last_session": "750ab0fc-82ba-4bb5-9819-64ec1ab9a047",
         "last_heartbeat": null
     },
-    "OMG-UM45L4G7-464": {
-        "duration": 365,
-        "hwid": "20CFA29550AABC56892870B6AA3CEA67",
-        "status": "active",
-        "note": "小帅起号2",
-        "create_date": 1784610464,
-        "activate_date": 1784610517,
-        "expire_date": 1816146517,
-        "last_session": "ae0431cb-9bba-4b6b-9bf8-c4c288065974",
-        "last_heartbeat": null
-    },
     "OMG-VEJOSSNC-6": {
         "duration": 365,
         "hwid": "2197428EA8FCAAEBE40D893608A6C5B8",
