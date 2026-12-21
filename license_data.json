@@ -118,13 +118,5 @@
         "create_date": 1797857926,
         "activate_date": 1797858259,
         "expire_date": 1799931859
-    },
-    "OMG-D243P7MG-ULY": {
-        "status": "active",
-        "duration": 211,
-        "note": "小帅起号",
-        "hwid": null,
-        "last_session": null,
-        "create_date": 1797858527
     }
 }
