@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "notes": "涛工坊 v1.1.0：首页账号胶囊与剩余天数常显；账号不绑机，同一账号同时只能一处在线；自动检测并一键更新；配套授权管理端；服务端迁到 Cloudflare Workers + D1。",
-  "url": "https://github.com/lina1581688-a11y/omg-license/releases/download/v1.1.0/taogongfang_v1.1.0.zip",
-  "sha256": "8be3b2f4f46e9c9956d93a805a18ca90e940a9379745ffdaef157e24870b9668",
-  "size": 205784291,
+  "version": "1.1.1",
+  "notes": "涛工坊 v1.1.1：修复登录/注册弹窗打不了字的问题；修复在注册窗点「取消」会直接把软件关掉的问题 —— 现在取消注册会退回登录窗，取消登录会给出「重新登录 / 退出程序」的选择。",
+  "url": "https://github.com/lina1581688-a11y/omg-license/releases/download/v1.1.1/taogongfang_v1.1.1.zip",
+  "sha256": "ac524f7e52eaa61a2e8521ea39cb16e70e03c424ca5a16d8e0a5064ee8061324",
+  "size": 205785493,
   "mandatory": false
 }
