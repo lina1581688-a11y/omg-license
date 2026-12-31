@@ -2,7 +2,7 @@
   "version": "1.1.0",
   "notes": "涛工坊 v1.1.0：首页账号胶囊与剩余天数常显；账号不绑机，同一账号同时只能一处在线；自动检测并一键更新；配套授权管理端；服务端迁到 Cloudflare Workers + D1。",
   "url": "https://github.com/lina1581688-a11y/omg-license/releases/download/v1.1.0/taogongfang_v1.1.0.zip",
-  "sha256": "5a5dc26ce21d0f294ea0ce038122efa6a2a050050ab2eb4db2a9311810e82791",
-  "size": 234440738,
+  "sha256": "8be3b2f4f46e9c9956d93a805a18ca90e940a9379745ffdaef157e24870b9668",
+  "size": 205784291,
   "mandatory": false
 }
